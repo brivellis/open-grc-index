@@ -4,8 +4,8 @@
   "homepage": "https://brivellis.com/open-grc-index/",
   "source": "https://github.com/brivellis/open-grc-index",
   "data_licence": "CC-BY-4.0",
-  "last_checked": "2026-11-14",
-  "count": 18,
+  "last_checked": "2026-12-02",
+  "count": 19,
   "types": {
     "open-source-tool": "Open-source tool",
     "free-template": "Free template or kit",
@@ -48,6 +48,39 @@
       ],
       "maintainer_text": false,
       "last_checked": "2026-11-14",
+      "signup_required": "no"
+    },
+    {
+      "id": "aims-in-practice-course",
+      "name": "AIMS in Practice (free course)",
+      "type": "free-course",
+      "url": "https://www.youtube.com/playlist?list=PLRPO4c6nxFuE",
+      "summary": "27 short lessons that build an AI management system step by step with the AIMS Starter Kit and a fictional company.",
+      "licence": "Free to watch",
+      "cost": "free",
+      "frameworks": [
+        "iso-iec-42001"
+      ],
+      "deployment": [
+        "online-course"
+      ],
+      "sources": [
+        "https://github.com/brivellis/aims-starter-kit-iso42001",
+        "https://www.youtube.com/playlist?list=PLRPO4c6nxFuE"
+      ],
+      "house": true,
+      "maintainer": "Brivellis",
+      "ai_ready": {
+        "mcp": "no",
+        "api": "no",
+        "llms_txt": "no"
+      },
+      "arabic": "no",
+      "regions": [
+        "global"
+      ],
+      "maintainer_text": false,
+      "last_checked": "2026-12-02",
       "signup_required": "no"
     },
     {
